@@ -1,3 +1,4 @@
+
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import { CheckCircle, Phone, Shield, Sparkles, Star } from 'lucide-react'
@@ -6,6 +7,10 @@ import SiteFooter from "@/components/site-footer"
 import GlassPanel from "@/components/glass-panel"
 import PricingCard from "@/components/pricing-card"
 import ContactForm from "@/components/contact-form"
+import Testimonials from "@/components/testimonials"
+import FAQ from "@/components/faq"
+import AboutSection from "@/components/AboutSection"
+
 
 export default function OnePageSite() {
   return (
@@ -89,34 +94,7 @@ export default function OnePageSite() {
         </section>
 
         {/* About */}
-        <section id="about" className="scroll-mt-24 relative" aria-label="About">
-          <div className="max-w-6xl mx-auto px-4 py-12 md:py-16">
-            <GlassPanel className="p-6 md:p-8">
-              <h2 className="text-2xl md:text-3xl font-semibold mb-3 text-white drop-shadow">
-                {"Welcome to Kade's Mobile Detailing: Your Car, Our Canvas"}
-              </h2>
-              <p className="text-white/90">
-                We bring premium mobile detailing directly to your doorstep—saving you time while delivering showroom
-                results. From the gentlest wash to precise paint correction and ceramic coatings, every vehicle gets
-                meticulous care tailored to its needs.
-              </p>
-              <ul className="mt-4 grid md:grid-cols-3 gap-4 text-white/90">
-                <li className="rounded-lg border border-white/20 bg-white/10 backdrop-blur-xl p-4 shadow-lg">
-                  <strong>Service Area</strong>
-                  <div>All over San Diego County</div>
-                </li>
-                <li className="rounded-lg border border-white/20 bg-white/10 backdrop-blur-xl p-4 shadow-lg">
-                  <strong>Customer First</strong>
-                  <div>100+ 5-star reviews and a satisfaction guarantee</div>
-                </li>
-                <li className="rounded-lg border border-white/20 bg-white/10 backdrop-blur-xl p-4 shadow-lg">
-                  <strong>Hassle Free</strong>
-                  <div>We bring water and power—just book and relax</div>
-                </li>
-              </ul>
-            </GlassPanel>
-          </div>
-        </section>
+        <AboutSection/>
 
         {/* Services */}
         <section
@@ -250,8 +228,14 @@ export default function OnePageSite() {
             </GlassPanel>
           </div>
         </section>
+
+          <Testimonials/>
+
+
+          <FAQ />
       </main>
 
+        
       <SiteFooter />
     </div>
   )
